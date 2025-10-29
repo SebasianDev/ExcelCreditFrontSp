@@ -1,0 +1,17 @@
+/* TaskCard specific styles */
+.task-card {
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+}
+
+.task-card .card-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.task-card .btn-group {
+  margin-top: auto;
+}
+
